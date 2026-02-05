@@ -142,10 +142,51 @@ button:disabled {
     background: rgba(22, 29, 56, 0.65);
     border-radius: 10px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     font-size: 12px;
     color: #6c7bb3;
+    position: relative;
+    gap: 4px;
+}
+
+.cell .label {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+}
+
+.badges {
+    display: flex;
+    gap: 4px;
+}
+
+.badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #dbe4ff;
+}
+
+.badge.station {
+    background: rgba(64, 224, 208, 0.25);
+    color: #b8fff2;
+}
+
+.badge.hazard.nebula {
+    background: rgba(142, 115, 255, 0.25);
+    color: #e0d6ff;
+}
+
+.badge.hazard.storm {
+    background: rgba(255, 126, 92, 0.25);
+    color: #ffd7c5;
+}
+
+.badge.hazard.asteroid {
+    background: rgba(255, 199, 89, 0.25);
+    color: #ffe6b0;
 }
 
 .cell.base {
@@ -179,6 +220,73 @@ button:disabled {
     border-radius: 12px;
     background: rgba(16, 22, 44, 0.7);
     margin-bottom: 12px;
+}
+
+.cargo .cargo-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #b4c2f0;
+}
+
+.cargo .cargo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(16, 22, 44, 0.7);
+    margin-bottom: 12px;
+}
+
+.cargo .cargo-item h3 {
+    margin: 0 0 4px;
+}
+
+.cargo .cargo-item p {
+    margin: 0;
+    font-size: 12px;
+    color: #b4c2f0;
+}
+
+.cargo .cargo-item.legendary {
+    border: 1px solid rgba(255, 214, 102, 0.45);
+}
+
+.cargo .cargo-item.rare {
+    border: 1px solid rgba(142, 115, 255, 0.45);
+}
+
+.upgrade-grid,
+.rep-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.upgrade-grid div,
+.rep-grid div {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(21, 28, 55, 0.6);
+}
+
+.upgrade-grid span,
+.rep-grid span {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #9aa8d6;
+}
+
+.upgrade-grid strong,
+.rep-grid strong {
+    font-size: 18px;
 }
 
 .trade .station h3 {
